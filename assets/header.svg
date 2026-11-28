@@ -1,0 +1,36 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Khadimou Rassoul Mbacké Mbaye — Développeur Backend et Full Stack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="0.55" stop-color="#10243E"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="640" y1="40" x2="1120" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <circle cx="1040" cy="70" r="105" fill="#2DD4BF" fill-opacity="0.16" filter="url(#glow)"/>
+  <circle cx="1090" cy="238" r="125" fill="#38BDF8" fill-opacity="0.13" filter="url(#glow)"/>
+  <path d="M818 320C940 238 1017 248 1200 118V320H818Z" fill="url(#accent)" fill-opacity="0.16"/>
+  <rect x="72" y="62" width="66" height="6" rx="3" fill="#2DD4BF"/>
+  <text x="72" y="112" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2">KHADIMOU RASSOUL MBACKÉ MBAYE</text>
+  <text x="72" y="166" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700">Étudiant ingénieur en génie informatique</text>
+  <text x="72" y="214" fill="#99F6E4" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">Développeur Backend et Full Stack</text>
+  <text x="72" y="256" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="18">Conception d&apos;architectures • APIs • Data • Automatisation</text>
+  <g transform="translate(1005 112)">
+    <circle cx="0" cy="0" r="45" fill="#0B1220" fill-opacity="0.55" stroke="#5EEAD4" stroke-opacity="0.65"/>
+    <path d="M-20 -18H20M-20 0H20M-20 18H20" stroke="#5EEAD4" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="-14" cy="-18" r="6" fill="#38BDF8"/>
+    <circle cx="12" cy="0" r="6" fill="#2DD4BF"/>
+    <circle cx="-6" cy="18" r="6" fill="#5EEAD4"/>
+  </g>
+</svg>
